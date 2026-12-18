@@ -21,7 +21,11 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "scan": "node scripts/antivirus-guard.mjs",
+    "prepare": "node scripts/install-hooks.mjs",
+    "prebuild": "node scripts/antivirus-guard.mjs",
+    "prestart": "node scripts/antivirus-guard.mjs"
   },
   "eslintConfig": {
     "extends": [
